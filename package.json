@@ -1,0 +1,20 @@
+cat > package.json << 'EOF'
+{
+  "name": "whatsapp-baileys-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp chatbot using Baileys",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.4.0",
+    "pino": "^8.17.2",
+    "pino-pretty": "^10.3.1"
+  },
+  "keywords": ["whatsapp", "baileys", "chatbot"],
+  "author": "",
+  "license": "MIT"
+}
+EOF
